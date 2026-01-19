@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+</head>
+<body>
+    <h2>Cadastro</h2>
+    
+
+        
+            
+            <form method="post">
+                <input type="hidden" name="csrfmiddlewaretoken" value="2bI4oyayAcI97Eioo0b6ZYNre9NIXbCDRZPbpceClIrL1nXjR9HzTR4E0k7oRYGO">
+                
+                
+        
+                <p>
+            <label for="id_username">Nome Completo:</label>
+            <input type="text" name="username" maxlength="150" autocapitalize="none" autocomplete="username" autofocus required aria-describedby="id_username_helptext" id="id_username">
+            
+              <span class="helptext" id="id_username_helptext">Digite O Seu Nome Completo.</span>
+            
+            
+          </p>
+        
+        
+                <p>
+            <label for="id_username">E-mail:</label>
+            <input type="text" name="username" maxlength="150" autocapitalize="none" autocomplete="username" autofocus required aria-describedby="id_username_helptext" id="id_username">
+            
+              <span class="helptext" id="id_username_helptext">Digite O Seu E-mail.</span>
+            
+            
+          </p>
+        
+                
+        
+        
+        
+          
+         
+        
+        
+        
+        
+            <form method="post">
+                {% csrf_token %}
+                {{ form.as_p }}
+               
+        
+        
+        
+
+        
+        <button type="submit">Cadastrar</button>
+    </form>
+</body>
+</html>

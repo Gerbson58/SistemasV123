@@ -1,0 +1,19 @@
+<!-- search.html -->
+<form action="{% url 'search' %}" method="GET">
+    <input type="text" name="q" placeholder="Digite sua pesquisa...">
+    <button type="submit">Pesquisar</button>
+</form>
+
+{% if  object_list %}
+    <ul>
+    {%for item in object_list%}
+        <li>{{ search }}</li> <!-- Exemplo de exibição de resultados -->
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>Nenhum resultado encontrado.</p>
+{% endif %}
+
+
+
+fields

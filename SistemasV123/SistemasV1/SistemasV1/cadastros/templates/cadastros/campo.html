@@ -1,0 +1,29 @@
+<body>
+
+{% block  %}
+<h3> Listar campo de dados
+<hr>
+<div class='table-responsive'>
+<table class='table table-strinped'>
+  <tr>
+  <th> Id</th>
+  <th> Nome</th>
+  <th> descrição</th>
+  <th> opção</th>
+  </tr>
+
+  {%for campo in object_list%}
+ 
+  <tr>
+    <td>{{campo.nome}}</td>
+    <td>{{campo.descricao}}</td>
+    <td> Editar</td>
+    <td> Excluir</td>
+   </tr>
+   {% endfor %}
+</table> 
+</div> 
+
+{% endblock  %}
+
+
